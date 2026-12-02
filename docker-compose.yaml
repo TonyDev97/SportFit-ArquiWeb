@@ -18,7 +18,7 @@ services:
       - SPRING_DATASOURCE_USERNAME=postgres
       - SPRING_DATASOURCE_PASSWORD=admin
       - SPRING_JPA_HIBERNATE_DDL_AUTO=update
-      - IP_FRONTEND=http://100.60.225.62:4200
+      - IP_FRONTEND=http://184.196.189.45:4200
   db:
     image: postgres:16-alpine
     volumes:
